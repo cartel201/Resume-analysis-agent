@@ -1,0 +1,1 @@
+We're hiring a Backend Python Developer to build LLM-based agents. Skills required: Python, FastAPI, LangChain, vector databases (Chroma, Pinecone), and cloud deployment (AWS or GCP). Bonus for experience with Ollama or Mistral.
